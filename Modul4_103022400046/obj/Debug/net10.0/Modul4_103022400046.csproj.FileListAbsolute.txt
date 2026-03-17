@@ -1,0 +1,15 @@
+C:\Users\4uLmost\source\repos\Modul4_103022400046\Modul4_103022400046\bin\Debug\net10.0\Modul4_103022400046.exe
+C:\Users\4uLmost\source\repos\Modul4_103022400046\Modul4_103022400046\bin\Debug\net10.0\Modul4_103022400046.deps.json
+C:\Users\4uLmost\source\repos\Modul4_103022400046\Modul4_103022400046\bin\Debug\net10.0\Modul4_103022400046.runtimeconfig.json
+C:\Users\4uLmost\source\repos\Modul4_103022400046\Modul4_103022400046\bin\Debug\net10.0\Modul4_103022400046.dll
+C:\Users\4uLmost\source\repos\Modul4_103022400046\Modul4_103022400046\bin\Debug\net10.0\Modul4_103022400046.pdb
+C:\Users\4uLmost\source\repos\Modul4_103022400046\Modul4_103022400046\obj\Debug\net10.0\Modul4_103022400046.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\4uLmost\source\repos\Modul4_103022400046\Modul4_103022400046\obj\Debug\net10.0\Modul4_103022400046.AssemblyInfoInputs.cache
+C:\Users\4uLmost\source\repos\Modul4_103022400046\Modul4_103022400046\obj\Debug\net10.0\Modul4_103022400046.AssemblyInfo.cs
+C:\Users\4uLmost\source\repos\Modul4_103022400046\Modul4_103022400046\obj\Debug\net10.0\Modul4_103022400046.csproj.CoreCompileInputs.cache
+C:\Users\4uLmost\source\repos\Modul4_103022400046\Modul4_103022400046\obj\Debug\net10.0\Modul4_103022400046.sourcelink.json
+C:\Users\4uLmost\source\repos\Modul4_103022400046\Modul4_103022400046\obj\Debug\net10.0\Modul4_103022400046.dll
+C:\Users\4uLmost\source\repos\Modul4_103022400046\Modul4_103022400046\obj\Debug\net10.0\refint\Modul4_103022400046.dll
+C:\Users\4uLmost\source\repos\Modul4_103022400046\Modul4_103022400046\obj\Debug\net10.0\Modul4_103022400046.pdb
+C:\Users\4uLmost\source\repos\Modul4_103022400046\Modul4_103022400046\obj\Debug\net10.0\Modul4_103022400046.genruntimeconfig.cache
+C:\Users\4uLmost\source\repos\Modul4_103022400046\Modul4_103022400046\obj\Debug\net10.0\ref\Modul4_103022400046.dll
